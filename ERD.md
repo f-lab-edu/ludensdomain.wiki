@@ -1,1 +1,1 @@
-![game erd vpd](https://user-images.githubusercontent.com/71559880/104180365-609dc000-5450-11eb-9682-f001ecee1e40.png)
+![image](https://user-images.githubusercontent.com/71559880/111853344-fd537100-895d-11eb-8539-f7513fd5738c.png)
