@@ -1,5 +1,5 @@
 ## 유저와 로그인 로직
-![image](https://user-images.githubusercontent.com/71559880/117482686-afdba380-af9f-11eb-9faf-76d214d69fa1.png)
+![user class diagram-유저](https://user-images.githubusercontent.com/71559880/130328455-efa47b23-0243-46aa-8d5b-0b7f6cf3aa09.png)
 
 <br>
 
