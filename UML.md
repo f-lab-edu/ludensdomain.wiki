@@ -13,8 +13,16 @@ LoginCheckAspect는 로그인 후 실행되는 모든 유저 관련 로직에서
 
 <br>
 
+<hr>
+
+<br>
+
 ## 게임 로직
 ![Game UML](https://user-images.githubusercontent.com/71559880/130347714-24961054-092f-4ca9-96e0-b2c71d69762e.png)
+
+<br>
+
+<hr>
 
 <br>
 
