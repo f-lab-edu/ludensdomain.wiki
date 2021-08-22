@@ -4,7 +4,7 @@
 <br>
 
 ## 게임 로직
-![image](https://user-images.githubusercontent.com/71559880/118525408-1cae2500-b77a-11eb-9185-ee1685e7d8ad.png)
+![Game UML](https://user-images.githubusercontent.com/71559880/130347714-24961054-092f-4ca9-96e0-b2c71d69762e.png)
 
 <br>
 
