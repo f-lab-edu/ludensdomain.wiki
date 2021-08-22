@@ -1,5 +1,5 @@
 ## 유저와 로그인 로직
-![user class diagram-유저](https://user-images.githubusercontent.com/71559880/130328455-efa47b23-0243-46aa-8d5b-0b7f6cf3aa09.png)
+![user class diagram-유저](https://user-images.githubusercontent.com/71559880/130349956-e368072f-10ad-4793-9866-1795407c298e.png)
 
 <br>
 
@@ -9,4 +9,4 @@
 <br>
 
 ## 게임 구매 및 충전 방식
-![image](https://user-images.githubusercontent.com/71559880/118833095-25c6ff80-b8fc-11eb-9f27-8a9685ef0d04.png)
+![purchase class diagram](https://user-images.githubusercontent.com/71559880/130349788-df01190f-3b20-4ca3-840a-0a6613686e63.png)
